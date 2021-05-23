@@ -14,3 +14,5 @@ Los condicionales de las líneas 48 a 65 realizan el cambio de ejes en la aceler
 En la función update, en la variable "t" se guarda el valor del tiempo total transcurrido, ya que Time.deltaTime, da el resultado entre el tiempo del frame anterior y el actual.
 
 Adicional a lo anterior se realizan las operaciones para calcular la velocidad y la posición en base a la aceleración, y la línea 83 actualiza la posición del cubo.
+
+[Video](https://github.com/FranciscoValdes-UABC/Practica4/blob/bc76c61d6f9f7632389758b2274fd58803a506a8/2021-05-23%2011-21-36.mp4)
